@@ -24,9 +24,7 @@
       --wa-dark: #19A860;
       --rose: #C84B78;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-
     html, body {
       min-height: 100%;
       background: radial-gradient(circle at top, #27121C 0%, var(--bg) 62%);
@@ -34,175 +32,66 @@
       font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       font-variant-numeric: tabular-nums;
     }
-
-    .shell {
-      max-width: 460px;
-      margin: 0 auto;
-      padding: 14px 12px 44px;
-    }
-
+    .shell { max-width: 460px; margin: 0 auto; padding: 14px 12px 44px; }
     .top-offer {
-      text-align: center;
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 0.9px;
-      color: var(--gold-soft);
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      flex-wrap: wrap;
+      text-align: center; font-size: 10px; font-weight: 800; letter-spacing: 0.9px;
+      color: var(--gold-soft); margin-bottom: 12px; display: flex; align-items: center;
+      justify-content: center; gap: 8px; flex-wrap: wrap;
     }
-
     .curr-switch {
-      display: inline-flex;
-      gap: 4px;
-      background: rgba(255, 255, 255, 0.05);
-      padding: 2px;
-      border-radius: 8px;
-      border: 1px solid var(--line);
+      display: inline-flex; gap: 4px; background: rgba(255,255,255,0.05);
+      padding: 2px; border-radius: 8px; border: 1px solid var(--line);
     }
     .curr-switch button {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      font-size: 10px;
-      font-weight: 800;
-      padding: 3px 7px;
-      border-radius: 6px;
-      cursor: pointer;
+      border: none; background: transparent; color: var(--muted);
+      font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 6px; cursor: pointer;
     }
-    .curr-switch button.active {
-      background: var(--gold);
-      color: #140B0E;
-    }
-
+    .curr-switch button.active { background: var(--gold); color: #140B0E; }
     .card {
       background: linear-gradient(180deg, var(--card-2) 0%, var(--card) 100%);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 20px 16px;
-      margin-bottom: 12px;
+      border: 1px solid var(--line); border-radius: 22px; padding: 20px 16px; margin-bottom: 12px;
     }
-
     .avatar {
-      width: 66px;
-      height: 66px;
-      margin: 0 auto 12px;
-      border-radius: 999px;
-      border: 1.5px solid var(--gold);
-      background: rgba(90, 11, 28, 0.45);
-      color: var(--gold-soft);
-      display: grid;
-      place-items: center;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 22px;
-      font-weight: 800;
+      width: 66px; height: 66px; margin: 0 auto 12px; border-radius: 999px;
+      border: 1.5px solid var(--gold); background: rgba(90,11,28,0.45); color: var(--gold-soft);
+      display: grid; place-items: center; font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 22px; font-weight: 800;
     }
-
-    .badges {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 10px;
-    }
+    .badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
     .badge {
-      font-size: 10px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(0, 0, 0, 0.25);
-      color: var(--ink);
+      font-size: 10px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      border: 1px solid var(--line); background: rgba(0,0,0,0.25); color: var(--ink);
     }
-
     .hero-title { text-align: center; }
-    .hero-title h1 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 23px;
-      font-weight: 800;
-      color: #FFFFFF;
-      margin-bottom: 4px;
-    }
+    .hero-title h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 23px; font-weight: 800; color: #FFFFFF; margin-bottom: 4px; }
     .hero-title p { font-size: 11.5px; color: var(--muted); }
-
     .divider { height: 1px; background: var(--line); margin: 15px 0; }
-
     .sec-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 10.5px;
-      font-weight: 800;
-      letter-spacing: 0.8px;
-      color: var(--gold-soft);
-      margin-bottom: 9px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 10.5px; font-weight: 800; letter-spacing: 0.8px; color: var(--gold-soft); margin-bottom: 9px;
     }
     .sec-head .sub { color: var(--muted); font-weight: 600; letter-spacing: 0; }
-
     .agents { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
     .agent-btn {
-      text-align: left;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 10px;
-      cursor: pointer;
-      color: var(--ink);
+      text-align: left; background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+      border-radius: 12px; padding: 10px; cursor: pointer; color: var(--ink);
     }
-    .agent-btn.active { border-color: var(--gold-soft); background: rgba(124, 58, 237, 0.14); }
+    .agent-btn.active { border-color: var(--gold-soft); background: rgba(212,175,55,0.12); }
     .agent-btn strong { display: block; font-size: 12.5px; color: #FFFFFF; margin-bottom: 2px; }
     .agent-btn span { display: block; font-size: 10.5px; color: var(--muted); }
-
     .cta-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
-    .btn-wa {
-      background: var(--wa);
-      color: #0B1912;
-      border: none;
-      border-radius: 10px;
-      padding: 11px;
-      font-weight: 800;
-      font-size: 12.5px;
-      cursor: pointer;
-    }
+    .btn-wa { background: var(--wa); color: #0B1912; border: none; border-radius: 10px; padding: 11px; font-weight: 800; font-size: 12.5px; cursor: pointer; }
     .btn-wa:hover { background: var(--wa-dark); color: #FFFFFF; }
-
-    .btn-call {
-      background: var(--rose);
-      color: #FFFFFF;
-      border: none;
-      border-radius: 10px;
-      padding: 11px;
-      font-weight: 800;
-      font-size: 12.5px;
-      cursor: pointer;
-    }
-
+    .btn-call { background: var(--rose); color: #FFFFFF; border: none; border-radius: 10px; padding: 11px; font-weight: 800; font-size: 12.5px; cursor: pointer; }
     .util-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
     .util-btn {
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--ink);
-      border: 1px solid var(--line);
-      border-radius: 9px;
-      padding: 8px 6px;
-      font-size: 11.5px;
-      font-weight: 700;
-      cursor: pointer;
+      background: rgba(255,255,255,0.04); color: var(--ink); border: 1px solid var(--line);
+      border-radius: 9px; padding: 8px 6px; font-size: 11.5px; font-weight: 700; cursor: pointer;
     }
-
     .listing {
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid var(--line);
-      border-radius: 13px;
-      padding: 12px;
-      margin-bottom: 8px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      cursor: pointer;
+      background: rgba(255,255,255,0.025); border: 1px solid var(--line); border-radius: 13px;
+      padding: 12px; margin-bottom: 8px; display: flex; justify-content: space-between;
+      align-items: center; gap: 10px; cursor: pointer;
     }
     .listing:hover { border-color: var(--gold); }
     .listing h3 { font-size: 13.5px; color: #FFFFFF; margin-bottom: 2px; }
@@ -210,131 +99,54 @@
     .listing strong { font-size: 13px; color: var(--gold-soft); }
     .listing-right { text-align: right; flex-shrink: 0; }
     .area-tag {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: rgba(212, 175, 55, 0.14);
-      color: var(--gold-soft);
-      margin-bottom: 6px;
+      display: inline-block; font-size: 10px; font-weight: 700; padding: 3px 8px;
+      border-radius: 999px; background: rgba(212,175,55,0.14); color: var(--gold-soft); margin-bottom: 6px;
     }
     .calc-link { display: block; font-size: 11px; color: var(--muted); font-weight: 700; }
-
-    .presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px; }
-    .preset-btn {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--line);
-      color: var(--ink);
-      border-radius: 8px;
-      padding: 7px 4px;
-      font-size: 11px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    .preset-btn.active { border-color: var(--gold); color: var(--gold-soft); background: rgba(212, 175, 55, 0.16); }
-
     .slider-box { margin-bottom: 11px; }
     .slider-box label { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); margin-bottom: 4px; }
     .slider-box strong { color: var(--gold-soft); }
     input[type="range"] { width: 100%; accent-color: var(--gold); }
-
-    .dur-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-bottom: 12px; }
+    .dur-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px; }
     .dur-btn {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--line);
-      color: var(--ink);
-      border-radius: 8px;
-      padding: 6px 2px;
-      font-size: 10.5px;
-      font-weight: 700;
-      cursor: pointer;
+      background: rgba(255,255,255,0.03); border: 1px solid var(--line); color: var(--ink);
+      border-radius: 8px; padding: 6px 4px; font-size: 10.5px; font-weight: 700; cursor: pointer;
     }
-    .dur-btn.active { border-color: var(--gold); color: var(--gold-soft); background: rgba(212, 175, 55, 0.16); }
-
+    .dur-btn.active { border-color: var(--gold); color: var(--gold-soft); background: rgba(212,175,55,0.16); }
+    .land-box {
+      background: rgba(0,0,0,0.22); border: 1px solid var(--line); border-radius: 12px;
+      padding: 10px 12px; margin-bottom: 12px; font-size: 11px; color: var(--muted);
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    }
+    .land-box strong { color: var(--gold-soft); font-size: 11.5px; }
     .est-banner {
       background: linear-gradient(135deg, var(--burgundy) 0%, var(--rose) 100%);
-      border: 1px solid var(--line-strong);
-      border-radius: 15px;
-      padding: 15px 12px;
-      text-align: center;
-      margin-bottom: 10px;
+      border: 1px solid var(--line-strong); border-radius: 15px; padding: 15px 12px;
+      text-align: center; margin-bottom: 10px;
     }
     .est-banner small { display: block; font-size: 10px; font-weight: 800; letter-spacing: 0.8px; color: rgba(255,255,255,0.85); }
-    .est-banner strong { display: block; font-size: 23px; font-weight: 800; color: #FFFFFF; margin: 4px 0 8px; }
-    .bar-track { height: 5px; border-radius: 999px; background: rgba(0,0,0,0.35); overflow: hidden; margin-bottom: 10px; }
-    .bar-fill { height: 100%; width: 20%; background: var(--gold-soft); }
+    .est-banner strong { display: block; font-size: 23px; font-weight: 800; color: #FFFFFF; margin: 4px 0 6px; }
+    .est-note { font-size: 10.5px; color: rgba(255,255,255,0.88); margin-bottom: 10px; }
     .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .split-box {
-      background: rgba(0, 0, 0, 0.28);
-      border-radius: 10px;
-      padding: 8px;
-      text-align: left;
-    }
+    .split-box { background: rgba(0,0,0,0.28); border-radius: 10px; padding: 8px; text-align: left; }
     .split-box span { display: block; font-size: 10px; color: rgba(255,255,255,0.8); }
     .split-box strong { font-size: 12.5px; color: #FFFFFF; }
-
-    .pin-box {
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid var(--line);
-      border-radius: 13px;
-      padding: 12px;
-      margin-bottom: 12px;
-    }
+    .pin-box { background: rgba(255,255,255,0.025); border: 1px solid var(--line); border-radius: 13px; padding: 12px; margin-bottom: 12px; }
     .pin-box p { font-size: 11.5px; color: var(--muted); line-height: 1.5; margin-bottom: 10px; }
     .pin-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-
     .field { margin-bottom: 8px; }
     .field input {
-      width: 100%;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 12.5px;
-      color: var(--ink);
+      width: 100%; background: rgba(255,255,255,0.04); border: 1px solid var(--line);
+      border-radius: 10px; padding: 10px 12px; font-size: 12.5px; color: var(--ink);
     }
-    .field input:focus { outline: none; border-color: var(--gold); }
-
     .footer-txt { text-align: center; font-size: 10.5px; color: var(--muted); margin-top: 8px; }
     .footer-txt strong { color: var(--gold-soft); }
-
-    .modal-bg {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 60;
-      background: rgba(0,0,0,0.72);
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
+    .modal-bg { display: none; position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,0.72); align-items: center; justify-content: center; padding: 16px; }
     .modal-bg.open { display: flex; }
-    .modal-card {
-      width: 100%;
-      max-width: 390px;
-      background: var(--card);
-      border: 1px solid var(--line-strong);
-      border-radius: 18px;
-      padding: 18px;
-    }
+    .modal-card { width: 100%; max-width: 390px; background: var(--card); border: 1px solid var(--line-strong); border-radius: 18px; padding: 18px; }
     .modal-card h3 { font-size: 16px; color: #FFFFFF; margin-bottom: 6px; }
     .modal-card p { font-size: 12.5px; color: var(--muted); line-height: 1.55; margin-bottom: 14px; }
-
-    .toast {
-      position: fixed;
-      bottom: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--gold);
-      color: #140B0E;
-      font-size: 12px;
-      font-weight: 800;
-      padding: 8px 14px;
-      border-radius: 999px;
-      display: none;
-      z-index: 80;
-    }
+    .toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--gold); color: #140B0E; font-size: 12px; font-weight: 800; padding: 8px 14px; border-radius: 999px; display: none; z-index: 80; }
     .toast.show { display: block; }
   </style>
 </head>
@@ -343,9 +155,9 @@
     <div class="top-offer">
       <span>GLOBAL PROPERTY DESK • FREE QR STANDEE</span>
       <span class="curr-switch">
-        <button type="button" class="active" data-c="USD" onclick="setCurr('USD')">USD</button>
-        <button type="button" class="curr-switch-btn" data-c="AED" onclick="setCurr('AED')">AED</button>
-        <button type="button" class="curr-switch-btn" data-c="GBP" onclick="setCurr('GBP')">GBP</button>
+        <button type="button" class="active" data-c="USD" onclick="setMarket('USD')">USD (US)</button>
+        <button type="button" data-c="GBP" onclick="setMarket('GBP')">GBP (UK)</button>
+        <button type="button" data-c="AED" onclick="setMarket('AED')">AED (DXB)</button>
       </span>
     </div>
 
@@ -353,111 +165,86 @@
       <div class="avatar">HK</div>
       <div class="badges">
         <span class="badge">✓ VERIFIED OVERSEAS DESK</span>
-        <span class="badge">RERA / FREEHOLD READY</span>
+        <span class="badge" id="marketBadge">US MORTGAGE / ESCROW</span>
       </div>
       <div class="hero-title">
         <h1>Horizon Estates Global</h1>
-        <p>Dubai Marina • West London • Palm Jumeirah • Overseas Desk</p>
+        <p>USA (Sq Ft &amp; Acres) • UK (Freehold) • Dubai (RERA)</p>
       </div>
 
       <div class="divider"></div>
-
-      <div class="sec-head">
-        <span>ACTIVE SALES DESK</span>
-        <span class="sub">+92 313 2532407</span>
-      </div>
+      <div class="sec-head"><span>ACTIVE SALES DESK</span><span class="sub">+92 313 2532407</span></div>
       <div class="agents">
-        <button type="button" class="agent-btn active" onclick="pickAgent(this, 'Sarah Jenkins (London / EU)')">
-          <strong>Sarah Jenkins</strong>
-          <span>Senior Advisor • UK/EU</span>
+        <button type="button" class="agent-btn active" onclick="pickAgent(this, 'Sarah Jenkins (US / UK)')">
+          <strong>Sarah Jenkins</strong><span>US &amp; UK Desk</span>
         </button>
-        <button type="button" class="agent-btn" onclick="pickAgent(this, 'Tariq Al-Mansoor (Dubai / GCC)')">
-          <strong>Tariq Al-Mansoor</strong>
-          <span>Prime Desk • UAE/GCC</span>
+        <button type="button" class="agent-btn" onclick="pickAgent(this, 'Tariq Al-Mansoor (Dubai)')">
+          <strong>Tariq Al-Mansoor</strong><span>GCC &amp; Dubai Desk</span>
         </button>
       </div>
 
       <div class="cta-pair">
-        <button type="button" class="btn-wa" onclick="wa('Inquiry via Global Property Card')">WhatsApp</button>
-        <button type="button" class="btn-call" onclick="openModal('Direct Callback', 'Request an overseas advisor call on WhatsApp.')">Call Now</button>
+        <button type="button" class="btn-wa" onclick="wa('Inquiry via Global Card')">WhatsApp</button>
+        <button type="button" class="btn-call" onclick="openModal('Direct Callback', 'Request an advisor callback on WhatsApp.')">Call Now</button>
       </div>
-
       <div class="util-row">
         <button type="button" class="util-btn" onclick="copyUrl()">Copy Link</button>
         <button type="button" class="util-btn" onclick="saveVcf()">Save vCard</button>
-        <button type="button" class="util-btn" onclick="openModal('Investor Brochure', 'Downloadable floorplans, yield sheet, and payment schedule ready for overseas buyers.')">Brochure</button>
+        <button type="button" class="util-btn" onclick="openModal('Brochure & Disclosures', 'Floorplans, acreage survey, HOA/service charges, and closing summary.')">Brochure</button>
       </div>
 
       <div class="divider"></div>
-
-      <div class="sec-head">
-        <span>FEATURED LISTINGS</span>
-        <span class="sub">Tap to calculate</span>
-      </div>
+      <div class="sec-head"><span>FEATURED LISTINGS</span><span class="sub">Tap to estimate</span></div>
       <div id="listingList"></div>
 
       <div class="divider"></div>
-
-      <div class="sec-head">
-        <span>SMART PAYMENT ESTIMATOR</span>
-        <span class="sub" id="deskTag">Dubai / Global</span>
-      </div>
-      <div class="presets">
-        <button type="button" class="preset-btn" onclick="setPrice(500000, this)">$500k</button>
-        <button type="button" class="preset-btn" onclick="setPrice(950000, this)">$950k</button>
-        <button type="button" class="preset-btn active" onclick="setPrice(1250000, this)">$1.25M</button>
-        <button type="button" class="preset-btn" onclick="setPrice(2400000, this)">$2.4M</button>
-      </div>
+      <div class="sec-head"><span>FINANCING ESTIMATOR</span><span class="sub" id="modeTag">Mortgage Term</span></div>
 
       <div class="slider-box">
-        <label for="pRange"><span>Property Price</span><strong id="pLabel">$1,250,000</strong></label>
-        <input id="pRange" type="range" min="250000" max="3500000" step="25000" value="1250000" oninput="recalc()" />
+        <label for="pRange"><span>Property Price</span><strong id="pLabel">$850,000</strong></label>
+        <input id="pRange" type="range" min="250000" max="3500000" step="25000" value="850000" oninput="recalc()" />
       </div>
       <div class="slider-box">
-        <label for="dRange"><span>Down Payment</span><strong id="dLabel">20%</strong></label>
+        <label for="dRange"><span>Down Payment / Deposit</span><strong id="dLabel">20%</strong></label>
         <input id="dRange" type="range" min="10" max="60" step="5" value="20" oninput="recalc()" />
       </div>
 
-      <div class="sec-head"><span>PLAN DURATION</span></div>
-      <div class="dur-row">
-        <button type="button" class="dur-btn" data-m="12" onclick="setMonths(12)">12 mo</button>
-        <button type="button" class="dur-btn" data-m="24" onclick="setMonths(24)">24 mo</button>
-        <button type="button" class="dur-btn active" data-m="36" onclick="setMonths(36)">36 mo</button>
-        <button type="button" class="dur-btn" data-m="48" onclick="setMonths(48)">48 mo</button>
-        <button type="button" class="dur-btn" data-m="60" onclick="setMonths(60)">60 mo</button>
+      <div class="slider-box" id="acreBox">
+        <label for="aRange"><span>Land Size (US Acres)</span><strong id="aLabel">2.5 acres</strong></label>
+        <input id="aRange" type="range" min="0.25" max="25" step="0.25" value="2.5" oninput="recalc()" />
       </div>
+
+      <div class="land-box" id="landInfo">
+        <span>Area Equivalent</span>
+        <strong id="sqftOut">108,900 sq.ft</strong>
+      </div>
+
+      <div class="dur-row" id="durRow"></div>
 
       <div class="est-banner">
-        <small>ESTIMATED MONTHLY PAYMENT</small>
-        <strong id="moOut">$27,778</strong>
-        <div class="bar-track"><div class="bar-fill" id="barFill"></div></div>
+        <small id="moTitle">ESTIMATED MONTHLY MORTGAGE</small>
+        <strong id="moOut">$4,424</strong>
+        <div class="est-note" id="estNote">Indicative 6.2% APR • Excludes property tax, HOA &amp; closing</div>
         <div class="split-grid">
-          <div class="split-box"><span>• Down Payment</span><strong id="dpOut">$250,000</strong></div>
-          <div class="split-box"><span>• Balance</span><strong id="balOut">$1,000,000</strong></div>
+          <div class="split-box"><span>• Down Payment</span><strong id="dpOut">$170,000</strong></div>
+          <div class="split-box"><span>• Financed Balance</span><strong id="balOut">$680,000</strong></div>
         </div>
       </div>
-      <button type="button" class="btn-wa" style="width:100%;" onclick="sendCalcWa()">Book Private Viewing on WhatsApp</button>
+      <button type="button" class="btn-wa" style="width:100%;" onclick="sendCalcWa()">Request Breakdown on WhatsApp</button>
 
       <div class="divider"></div>
-
-      <div class="sec-head">
-        <span>OFFICE PIN &amp; BROCHURE</span>
-        <span class="sub">Marina / London</span>
-      </div>
+      <div class="sec-head"><span>COMPLIANCE &amp; DOCS</span><span class="sub" id="docTag">Title / Escrow</span></div>
       <div class="pin-box">
-        <p>Marina Plaza Tower, Suite 1402 • Freehold &amp; escrow documentation available on request.</p>
+        <p id="docCopy">US: Sq Ft &amp; acres used (1 acre = 43,560 sq.ft). Mortgage, HOA dues, closing costs &amp; property tax apply.</p>
         <div class="pin-btns">
-          <button type="button" class="util-btn" onclick="openModal('Office Location', 'Marina Plaza Tower, Suite 1402 — Direct virtual &amp; in-person viewings.')">Open Maps</button>
-          <button type="button" class="util-btn" onclick="openModal('Preview Brochure', 'Investor deck with floorplans, ROI projections, and handover dates.')">Preview Brochure</button>
+          <button type="button" class="util-btn" onclick="openModal('Desk Coverage', 'Virtual tours &amp; timezone slots for New York, London, and Dubai.')">Open Maps</button>
+          <button type="button" class="util-btn" onclick="openModal('Preview Brochure', 'Market-specific fee sheet, floorplans, and handover schedule.')">Preview Brochure</button>
         </div>
       </div>
 
-      <div class="sec-head">
-        <span>REQUEST INSTANT CALLBACK</span>
-        <span class="sub">WhatsApp Desk</span>
-      </div>
+      <div class="sec-head"><span>REQUEST INSTANT CALLBACK</span><span class="sub">WhatsApp Desk</span></div>
       <div class="field"><input id="cbName" type="text" placeholder="Your Full Name" /></div>
-      <div class="field"><input id="cbPhone" type="text" placeholder="Phone / WhatsApp (e.g. +971-50-xxxxxxx)" /></div>
+      <div class="field"><input id="cbPhone" type="text" placeholder="Phone / WhatsApp (e.g. +1 / +44 / +971)" /></div>
       <button type="button" class="btn-call" style="width:100%;" onclick="sendCallback()">Send Callback Request on WhatsApp</button>
 
       <div class="footer-txt">Powered by <strong>HK Media</strong> • Global Digital Property Cards</div>
@@ -477,29 +264,69 @@
   <div class="toast" id="toast">Copied</div>
 
   <script>
-    const CARD_TIER_REF = "$37";
     const WA_PHONE = "923132532407";
-    const RATES = {
-      USD: { sym: "$", rate: 1 },
-      AED: { sym: "AED ", rate: 3.6725 },
-      GBP: { sym: "£", rate: 0.79 }
+    const SQFT_PER_ACRE = 43560;
+    const MARKETS = {
+      USD: {
+        sym: "$", rate: 1, badge: "US MORTGAGE / ESCROW", mode: "Mortgage Term",
+        moTitle: "ESTIMATED MONTHLY MORTGAGE",
+        note: "Indicative 6.2% APR • Excludes property tax, HOA & closing",
+        docTag: "Title / Escrow",
+        docCopy: "US: Sq Ft & acres used (1 acre = 43,560 sq.ft). Mortgage, HOA dues, closing costs & property tax apply.",
+        terms: [15, 20, 25, 30], defaultTerm: 30, rateAnnual: 0.062, isPlan: false, showAcres: true
+      },
+      GBP: {
+        sym: "£", rate: 0.79, badge: "UK FREEHOLD / MORTGAGE", mode: "Mortgage Term",
+        moTitle: "ESTIMATED MONTHLY MORTGAGE",
+        note: "Indicative 4.8% rate • SDLT & solicitor fees separate",
+        docTag: "Freehold / Lease",
+        docCopy: "UK: Sq Ft used. Check Freehold vs Leasehold, service charge, ground rent & SDLT.",
+        terms: [15, 20, 25, 30], defaultTerm: 25, rateAnnual: 0.048, isPlan: false, showAcres: false
+      },
+      AED: {
+        sym: "AED ", rate: 3.6725, badge: "DUBAI RERA / PAYMENT PLAN", mode: "Installments",
+        moTitle: "ESTIMATED MONTHLY PLAN",
+        note: "0% dev-plan indicative • 4% DLD & trustee fees separate",
+        docTag: "RERA / Escrow",
+        docCopy: "Dubai: Sq Ft used. Off-plan payment plans (60/40, post-handover) or UAE mortgage; DLD applies.",
+        terms: [24, 36, 48, 60], defaultTerm: 36, rateAnnual: 0, isPlan: true, showAcres: false
+      }
     };
     const LISTINGS = [
-      { title: "3-Bed Sea-Facing Apartment", meta: "2,400 Sq Ft • Freehold / Easy Plan", area: "Dubai Marina", usd: 1250000 },
-      { title: "250 Sq Yds Residential Plot", meta: "Prime Precinct • Handover Ready", area: "Palm Desk", usd: 950000 },
-      { title: "Commercial Corner Suite", meta: "Main Boulevard • High Rental Yield", area: "West London", usd: 1850000 }
+      { market: "USD", title: "Texas Ranch & Residence", meta: "2.5 acres (108,900 sq.ft) • 30-Yr Mortgage", area: "USA • Acres", usd: 850000 },
+      { market: "GBP", title: "Kensington Garden Flat", meta: "1,480 sq.ft • Freehold • SDLT & Conveyancing", area: "UK • GBP", usd: 1150000 },
+      { market: "AED", title: "Marina Sky Penthouse", meta: "2,400 sq.ft • 60/40 Plan • RERA Escrow", area: "Dubai • AED", usd: 1250000 }
     ];
-    let curr = "USD", months = 36, agent = "Sarah Jenkins (London / EU)";
+    let mkt = "USD", term = 30, agent = "Sarah Jenkins (US / UK)";
 
     function fmt(usd) {
-      return RATES[curr].sym + Math.round(usd * RATES[curr].rate).toLocaleString("en-US");
+      const m = MARKETS[mkt];
+      return m.sym + Math.round(usd * m.rate).toLocaleString("en-US");
     }
-    function setCurr(c) {
-      curr = c;
-      document.querySelectorAll(".curr-switch button").forEach(b => b.classList.toggle("active", b.dataset.c === c));
+    function setMarket(code) {
+      mkt = code;
+      const m = MARKETS[code];
+      term = m.defaultTerm;
+      document.querySelectorAll(".curr-switch button").forEach(b => b.classList.toggle("active", b.dataset.c === code));
+      document.getElementById("marketBadge").textContent = m.badge;
+      document.getElementById("modeTag").textContent = m.mode;
+      document.getElementById("moTitle").textContent = m.moTitle;
+      document.getElementById("estNote").textContent = m.note;
+      document.getElementById("docTag").textContent = m.docTag;
+      document.getElementById("docCopy").textContent = m.docCopy;
+      document.getElementById("acreBox").style.display = m.showAcres ? "block" : "none";
+      document.getElementById("landInfo").style.display = m.showAcres ? "flex" : "none";
+      renderTerms();
       renderListings();
       recalc();
     }
+    function renderTerms() {
+      const m = MARKETS[mkt];
+      document.getElementById("durRow").innerHTML = m.terms.map(t => `
+        <button type="button" class="dur-btn ${t === term ? "active" : ""}" onclick="setTerm(${t})">${t} ${m.isPlan ? "mo" : "yr"}</button>
+      `).join("");
+    }
+    function setTerm(t) { term = t; renderTerms(); recalc(); }
     function pickAgent(el, name) {
       agent = name;
       document.querySelectorAll(".agent-btn").forEach(b => b.classList.remove("active"));
@@ -507,7 +334,7 @@
     }
     function renderListings() {
       document.getElementById("listingList").innerHTML = LISTINGS.map(l => `
-        <div class="listing" onclick="setPrice(${l.usd})">
+        <div class="listing" onclick="setMarket('${l.market}'); setPrice(${l.usd});">
           <div>
             <h3>${l.title}</h3>
             <p>${l.meta}</p>
@@ -515,53 +342,52 @@
           </div>
           <div class="listing-right">
             <span class="area-tag">${l.area}</span>
-            <span class="calc-link">Calculate →</span>
+            <span class="calc-link">Estimate →</span>
           </div>
         </div>
       `).join("");
     }
-    function setPrice(usd, el) {
+    function setPrice(usd) {
       const r = document.getElementById("pRange");
       r.value = Math.min(Math.max(usd, Number(r.min)), Number(r.max));
-      if (el) {
-        document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
-        el.classList.add("active");
-      }
-      recalc();
-    }
-    function setMonths(m) {
-      months = m;
-      document.querySelectorAll(".dur-btn").forEach(b => b.classList.toggle("active", Number(b.dataset.m) === m));
       recalc();
     }
     function recalc() {
+      const m = MARKETS[mkt];
       const p = Number(document.getElementById("pRange").value);
       const d = Number(document.getElementById("dRange").value);
+      const acres = Number(document.getElementById("aRange").value);
       document.getElementById("pLabel").textContent = fmt(p);
       document.getElementById("dLabel").textContent = d + "%";
+      document.getElementById("aLabel").textContent = acres + " acres";
+      document.getElementById("sqftOut").textContent = Math.round(acres * SQFT_PER_ACRE).toLocaleString("en-US") + " sq.ft";
+
       const dp = p * (d / 100);
       const bal = p - dp;
-      const mo = bal / months;
+      let mo;
+      if (m.isPlan) {
+        mo = bal / term;
+      } else {
+        const r = m.rateAnnual / 12, n = term * 12;
+        mo = (bal * r) / (1 - Math.pow(1 + r, -n));
+      }
       document.getElementById("dpOut").textContent = fmt(dp);
       document.getElementById("balOut").textContent = fmt(bal);
       document.getElementById("moOut").textContent = fmt(mo);
-      document.getElementById("barFill").style.width = Math.min(100, Math.max(12, d)) + "%";
     }
     function wa(text) {
-      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text + " | " + agent + " | " + curr)}`, "_blank", "noopener");
+      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text + " | " + agent + " | " + mkt)}`, "_blank", "noopener");
     }
     function sendCalcWa() {
-      wa(`Viewing Request: ${document.getElementById("pLabel").textContent}, ${months} mo (${document.getElementById("moOut").textContent}/mo)`);
+      const extra = mkt === "USD" ? `, ${document.getElementById("aRange").value} acres` : "";
+      wa(`Estimate (${mkt}${extra}): ${document.getElementById("pLabel").textContent}, ${term}${MARKETS[mkt].isPlan ? " mo" : " yr"} -> ${document.getElementById("moOut").textContent}/mo`);
     }
     function sendCallback() {
       const n = document.getElementById("cbName").value.trim() || "Overseas Buyer";
       const ph = document.getElementById("cbPhone").value.trim() || "Not provided";
-      wa(`Callback Request — Name: ${n}, Phone: ${ph}`);
+      wa(`Callback (${mkt}) — Name: ${n}, Phone: ${ph}`);
     }
-    function copyUrl() {
-      navigator.clipboard?.writeText(location.href).catch(() => {});
-      toast("Link copied");
-    }
+    function copyUrl() { navigator.clipboard?.writeText(location.href).catch(() => {}); toast("Link copied"); }
     function saveVcf() {
       const vcf = "BEGIN:VCARD\nVERSION:3.0\nFN:Horizon Estates Global\nTEL;TYPE=CELL:+923132532407\nEND:VCARD";
       const a = document.createElement("a");
@@ -578,12 +404,10 @@
     function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
     function toast(msg) {
       const el = document.getElementById("toast");
-      el.textContent = msg;
-      el.classList.add("show");
+      el.textContent = msg; el.classList.add("show");
       setTimeout(() => el.classList.remove("show"), 1600);
     }
-    renderListings();
-    recalc();
+    renderTerms(); renderListings(); recalc();
   </script>
 </body>
 </html>
