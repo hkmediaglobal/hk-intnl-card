@@ -1,334 +1,336 @@
-<html>
-        <head><title>Downloaded HTML</title></head>
-        <body>
-            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#140B0E" />
-  <title>HK Media — International Digital Property Card</title>
+  <title>HK Media — Global Digital Property Card</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #140B0E;
-      --surface: #1E1217;
-      --surface-2: #28151C;
+      --bg: #110C10;
+      --card: #1A131A;
+      --card-2: #241720;
       --burgundy: #5A0B1C;
-      --burgundy-dark: #340610;
       --gold: #D4AF37;
       --gold-soft: #F3DF9A;
-      --ink: #F8F3F4;
-      --muted: #C2B2B7;
-      --line: rgba(212, 175, 55, 0.22);
-      --line-strong: rgba(212, 175, 55, 0.65);
-      --wa: #18A957;
-      --wa-dark: #128543;
+      --ink: #F8F3F6;
+      --muted: #B8AAB4;
+      --line: rgba(212, 175, 55, 0.25);
+      --line-strong: rgba(212, 175, 55, 0.72);
+      --wa: #26D07C;
+      --wa-dark: #19A860;
+      --rose: #C84B78;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 
     html, body {
-      width: 100%;
       min-height: 100%;
-      background: var(--bg);
+      background: radial-gradient(circle at top, #27121C 0%, var(--bg) 62%);
       color: var(--ink);
       font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      overflow-x: hidden;
       font-variant-numeric: tabular-nums;
     }
 
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: rgba(20, 11, 14, 0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-      padding: 10px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+    .shell {
+      max-width: 460px;
+      margin: 0 auto;
+      padding: 14px 12px 44px;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      min-width: 0;
-    }
-
-    .brand-mark {
-      height: 36px;
-      padding: 0 11px;
-      border-radius: 9px;
-      border: 1px solid var(--line-strong);
-      background: linear-gradient(135deg, var(--burgundy) 0%, var(--burgundy-dark) 100%);
-      color: var(--gold-soft);
-      font-family: 'Plus Jakarta Sans', sans-serif;
+    .top-offer {
+      text-align: center;
+      font-size: 10px;
       font-weight: 800;
-      font-size: 12.5px;
       letter-spacing: 0.9px;
+      color: var(--gold-soft);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .curr-switch {
+      display: inline-flex;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+    .curr-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .curr-switch button.active {
+      background: var(--gold);
+      color: #140B0E;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--card-2) 0%, var(--card) 100%);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px 16px;
+      margin-bottom: 12px;
+    }
+
+    .avatar {
+      width: 66px;
+      height: 66px;
+      margin: 0 auto 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold);
+      background: rgba(90, 11, 28, 0.45);
+      color: var(--gold-soft);
       display: grid;
       place-items: center;
-      white-space: nowrap;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
     }
 
-    .brand-meta strong { display: block; font-size: 13.5px; color: #FFFFFF; white-space: nowrap; }
-    .brand-meta span { display: block; font-size: 9.5px; color: var(--gold-soft); letter-spacing: 0.8px; font-weight: 700; white-space: nowrap; }
+    .badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(0, 0, 0, 0.25);
+      color: var(--ink);
+    }
 
-    .nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .hero-title { text-align: center; }
+    .hero-title h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 23px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+    .hero-title p { font-size: 11.5px; color: var(--muted); }
 
+    .divider { height: 1px; background: var(--line); margin: 15px 0; }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: var(--gold-soft);
+      margin-bottom: 9px;
+    }
+    .sec-head .sub { color: var(--muted); font-weight: 600; letter-spacing: 0; }
+
+    .agents { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+    .agent-btn {
+      text-align: left;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .agent-btn.active { border-color: var(--gold-soft); background: rgba(124, 58, 237, 0.14); }
+    .agent-btn strong { display: block; font-size: 12.5px; color: #FFFFFF; margin-bottom: 2px; }
+    .agent-btn span { display: block; font-size: 10.5px; color: var(--muted); }
+
+    .cta-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
     .btn-wa {
       background: var(--wa);
+      color: #0B1912;
+      border: none;
+      border-radius: 10px;
+      padding: 11px;
+      font-weight: 800;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .btn-wa:hover { background: var(--wa-dark); color: #FFFFFF; }
+
+    .btn-call {
+      background: var(--rose);
       color: #FFFFFF;
       border: none;
       border-radius: 10px;
-      padding: 9px 13px;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 12px;
-      cursor: pointer;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .btn-wa:hover { background: var(--wa-dark); }
-
-    .btn-outline {
-      background: rgba(212, 175, 55, 0.1);
-      color: var(--gold-soft);
-      border: 1px solid var(--line-strong);
-      border-radius: 10px;
-      padding: 8px 12px;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 12px;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    @media (max-width: 520px) {
-      .brand-meta { display: none; }
-      .btn-outline { padding: 8px 10px; }
-    }
-
-    .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
-
-    .hero {
-      background: linear-gradient(180deg, var(--burgundy) 0%, var(--burgundy-dark) 62%, var(--surface) 100%);
-      border: 1px solid var(--line-strong);
-      border-radius: 22px;
-      padding: 28px 20px;
-      margin-bottom: 22px;
-    }
-
-    .kicker {
-      display: inline-block;
-      border: 1px solid var(--line-strong);
-      background: rgba(212, 175, 55, 0.14);
-      color: var(--gold-soft);
-      font-size: 10.5px;
+      padding: 11px;
       font-weight: 800;
-      letter-spacing: 1px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
-
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center; }
-    @media (min-width: 800px) { .hero-grid { grid-template-columns: 1.25fr 0.75fr; } }
-
-    .hero h1 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(28px, 4.8vw, 42px);
-      font-weight: 800;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-      color: #FFFFFF;
-      margin-bottom: 10px;
-    }
-    .hero p { color: var(--muted); font-size: 14px; line-height: 1.6; margin-bottom: 16px; }
-
-    .curr-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .curr-btn {
-      background: rgba(0, 0, 0, 0.35);
-      color: var(--muted);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 7px 12px;
-      font-size: 12px;
-      font-weight: 700;
+      font-size: 12.5px;
       cursor: pointer;
     }
-    .curr-btn.active { background: var(--gold); color: #140B0E; border-color: var(--gold); }
 
-    .price-box {
-      background: rgba(0, 0, 0, 0.35);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 18px;
-    }
-    .price-box small { display: block; color: var(--gold-soft); font-size: 10.5px; font-weight: 800; letter-spacing: 0.9px; margin-bottom: 6px; }
-    .price-box strong { display: block; font-size: 30px; font-weight: 800; color: #FFFFFF; margin-bottom: 4px; }
-    .price-box span { display: block; color: var(--muted); font-size: 12.5px; margin-bottom: 14px; }
-
-    .quick-actions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-    .quick-actions button {
-      background: var(--surface);
+    .util-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+    .util-btn {
+      background: rgba(255, 255, 255, 0.04);
       color: var(--ink);
       border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 10px;
-      font-size: 12px;
+      border-radius: 9px;
+      padding: 8px 6px;
+      font-size: 11.5px;
       font-weight: 700;
       cursor: pointer;
     }
-    .quick-actions button:hover { border-color: var(--gold); color: var(--gold-soft); }
-
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 20px;
-      margin-bottom: 22px;
-    }
-
-    .panel-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
-    .panel-head h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; font-weight: 800; color: #FFFFFF; }
-    .panel-head span { font-size: 12px; color: var(--gold-soft); font-weight: 700; }
-
-    .listings { display: grid; grid-template-columns: 1fr; gap: 14px; }
-    @media (min-width: 740px) { .listings { grid-template-columns: repeat(3, 1fr); } }
 
     .listing {
-      background: var(--bg);
+      background: rgba(255, 255, 255, 0.025);
       border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 16px;
+      border-radius: 13px;
+      padding: 12px;
+      margin-bottom: 8px;
       display: flex;
-      flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
     }
-    .listing .tag { font-size: 10px; font-weight: 800; letter-spacing: 0.8px; color: var(--gold); margin-bottom: 4px; }
-    .listing h3 { font-size: 16px; font-weight: 800; color: #FFFFFF; margin-bottom: 4px; }
-    .listing .loc { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
-    .listing .amt { font-size: 18px; font-weight: 800; color: var(--gold-soft); }
-    .listing .specs { font-size: 11.5px; color: var(--muted); }
+    .listing:hover { border-color: var(--gold); }
+    .listing h3 { font-size: 13.5px; color: #FFFFFF; margin-bottom: 2px; }
+    .listing p { font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+    .listing strong { font-size: 13px; color: var(--gold-soft); }
+    .listing-right { text-align: right; flex-shrink: 0; }
+    .area-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold-soft);
+      margin-bottom: 6px;
+    }
+    .calc-link { display: block; font-size: 11px; color: var(--muted); font-weight: 700; }
 
-    .calc-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
-    @media (min-width: 740px) { .calc-grid { grid-template-columns: 1.2fr 0.8fr; align-items: center; } }
-    .slider-row { margin-bottom: 14px; }
-    .slider-row label { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
-    .slider-row label strong { color: var(--gold-soft); }
+    .presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px; }
+    .preset-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 7px 4px;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .preset-btn.active { border-color: var(--gold); color: var(--gold-soft); background: rgba(212, 175, 55, 0.16); }
+
+    .slider-box { margin-bottom: 11px; }
+    .slider-box label { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); margin-bottom: 4px; }
+    .slider-box strong { color: var(--gold-soft); }
     input[type="range"] { width: 100%; accent-color: var(--gold); }
 
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-    .chip {
-      background: var(--bg);
-      color: var(--ink);
+    .dur-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-bottom: 12px; }
+    .dur-btn {
+      background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--line);
+      color: var(--ink);
       border-radius: 8px;
-      padding: 7px 12px;
-      font-size: 12px;
+      padding: 6px 2px;
+      font-size: 10.5px;
       font-weight: 700;
       cursor: pointer;
     }
-    .chip.active { background: rgba(212, 175, 55, 0.2); border-color: var(--gold); color: var(--gold-soft); }
+    .dur-btn.active { border-color: var(--gold); color: var(--gold-soft); background: rgba(212, 175, 55, 0.16); }
 
-    .est-card {
-      background: var(--bg);
+    .est-banner {
+      background: linear-gradient(135deg, var(--burgundy) 0%, var(--rose) 100%);
       border: 1px solid var(--line-strong);
-      border-radius: 16px;
-      padding: 18px;
+      border-radius: 15px;
+      padding: 15px 12px;
       text-align: center;
+      margin-bottom: 10px;
     }
-    .est-card small { display: block; color: var(--muted); font-size: 11px; letter-spacing: 0.7px; margin-bottom: 6px; }
-    .est-card strong { display: block; font-size: 28px; color: var(--gold-soft); font-weight: 800; margin-bottom: 6px; }
-    .est-card span { font-size: 12px; color: var(--muted); }
+    .est-banner small { display: block; font-size: 10px; font-weight: 800; letter-spacing: 0.8px; color: rgba(255,255,255,0.85); }
+    .est-banner strong { display: block; font-size: 23px; font-weight: 800; color: #FFFFFF; margin: 4px 0 8px; }
+    .bar-track { height: 5px; border-radius: 999px; background: rgba(0,0,0,0.35); overflow: hidden; margin-bottom: 10px; }
+    .bar-fill { height: 100%; width: 20%; background: var(--gold-soft); }
+    .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .split-box {
+      background: rgba(0, 0, 0, 0.28);
+      border-radius: 10px;
+      padding: 8px;
+      text-align: left;
+    }
+    .split-box span { display: block; font-size: 10px; color: rgba(255,255,255,0.8); }
+    .split-box strong { font-size: 12.5px; color: #FFFFFF; }
 
-    .agents { display: grid; grid-template-columns: 1fr; gap: 12px; }
-    @media (min-width: 680px) { .agents { grid-template-columns: repeat(2, 1fr); } }
-    .agent {
-      background: var(--bg);
+    .pin-box {
+      background: rgba(255, 255, 255, 0.025);
       border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      border-radius: 13px;
+      padding: 12px;
+      margin-bottom: 12px;
     }
-    .agent strong { display: block; font-size: 14px; color: #FFFFFF; }
-    .agent span { font-size: 12px; color: var(--muted); }
+    .pin-box p { font-size: 11.5px; color: var(--muted); line-height: 1.5; margin-bottom: 10px; }
+    .pin-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
-    .pricing-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
-    @media (min-width: 740px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); } }
-    .plan {
-      background: var(--bg);
+    .field { margin-bottom: 8px; }
+    .field input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: var(--ink);
     }
-    .plan.pro {
-      background: linear-gradient(180deg, var(--surface-2) 0%, var(--burgundy-dark) 100%);
-      border: 1.5px solid var(--gold);
-    }
-    .plan h3 { font-size: 19px; font-weight: 800; color: #FFFFFF; margin-bottom: 4px; }
-    .plan .price { font-size: 28px; font-weight: 800; color: var(--gold-soft); margin-bottom: 8px; }
-    .plan ul { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 12.5px; color: var(--ink); }
-    .plan ul li::before { content: "✓ "; color: var(--gold); font-weight: 800; }
+    .field input:focus { outline: none; border-color: var(--gold); }
 
-    .modal-backdrop {
+    .footer-txt { text-align: center; font-size: 10.5px; color: var(--muted); margin-top: 8px; }
+    .footer-txt strong { color: var(--gold-soft); }
+
+    .modal-bg {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 60;
-      background: rgba(0, 0, 0, 0.72);
+      background: rgba(0,0,0,0.72);
       align-items: center;
       justify-content: center;
       padding: 16px;
     }
-    .modal-backdrop.open { display: flex; }
-    .modal {
-      background: var(--surface);
+    .modal-bg.open { display: flex; }
+    .modal-card {
+      width: 100%;
+      max-width: 390px;
+      background: var(--card);
       border: 1px solid var(--line-strong);
       border-radius: 18px;
-      max-width: 480px;
-      width: 100%;
-      padding: 22px;
+      padding: 18px;
     }
-    .modal h3 { font-size: 18px; color: #FFFFFF; margin-bottom: 8px; }
-    .modal p { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 14px; }
+    .modal-card h3 { font-size: 16px; color: #FFFFFF; margin-bottom: 6px; }
+    .modal-card p { font-size: 12.5px; color: var(--muted); line-height: 1.55; margin-bottom: 14px; }
 
-    .footer-note {
-      border-top: 1px solid var(--line);
-      padding-top: 16px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 12px;
-      color: var(--muted);
-    }
     .toast {
       position: fixed;
-      bottom: 18px;
+      bottom: 16px;
       left: 50%;
       transform: translateX(-50%);
       background: var(--gold);
       color: #140B0E;
+      font-size: 12px;
       font-weight: 800;
-      font-size: 12.5px;
-      padding: 9px 16px;
+      padding: 8px 14px;
       border-radius: 999px;
       display: none;
       z-index: 80;
@@ -337,301 +339,251 @@
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#">
-      <div class="brand-mark">HK MEDIA</div>
-      <div class="brand-meta">
-        <strong>International Card</strong>
-        <span>GLOBAL PROPERTY SHOWCASE</span>
-      </div>
-    </a>
-    <div class="nav-actions">
-      <button type="button" class="btn-outline" onclick="copyShareLink()">Copy Link</button>
-      <button type="button" class="btn-wa" onclick="inquiry('General Overseas Inquiry')">WhatsApp Desk</button>
+  <main class="shell">
+    <div class="top-offer">
+      <span>GLOBAL PROPERTY DESK • FREE QR STANDEE</span>
+      <span class="curr-switch">
+        <button type="button" class="active" data-c="USD" onclick="setCurr('USD')">USD</button>
+        <button type="button" class="curr-switch-btn" data-c="AED" onclick="setCurr('AED')">AED</button>
+        <button type="button" class="curr-switch-btn" data-c="GBP" onclick="setCurr('GBP')">GBP</button>
+      </span>
     </div>
-  </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <div class="kicker">● BUILT FOR $1,000+ DEAL CONVERSIONS</div>
-      <div class="hero-grid">
-        <div>
-          <h1>One Global Link for Overseas Buyers</h1>
-          <p>Replace scattered PDFs and slow email threads with a mobile-first property card featuring multi-currency pricing, payment estimates, brochure previews, and instant WhatsApp routing.</p>
-          <div class="curr-bar" role="group" aria-label="Currency selector">
-            <button type="button" class="curr-btn active" data-curr="USD" onclick="setCurrency('USD')">USD ($)</button>
-            <button type="button" class="curr-btn" data-curr="AED" onclick="setCurrency('AED')">AED (د.إ)</button>
-            <button type="button" class="curr-btn" data-curr="GBP" onclick="setCurrency('GBP')">GBP (£)</button>
-          </div>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;">
-            <button type="button" class="btn-wa" onclick="inquiry('Requesting Live Card Setup')">Claim Your Card</button>
-            <button type="button" class="btn-outline" onclick="openBrochure()">Preview Brochure &amp; Floorplan</button>
-          </div>
-        </div>
-
-        <div class="price-box">
-          <small>FEATURED GLOBAL ASSET</small>
-          <strong id="heroPrice">$1,250,000</strong>
-          <span id="heroSub">Marina Sky Penthouse • Dubai &amp; Global Desk</span>
-          <div class="quick-actions">
-            <button type="button" onclick="downloadVCard()">Save vCard</button>
-            <button type="button" onclick="openMap()">Map &amp; Timezone</button>
-            <button type="button" onclick="openBrochure()">Floorplan</button>
-            <button type="button" onclick="inquiry('Viewing Slot Request')">Book Viewing</button>
-          </div>
-        </div>
+    <section class="card">
+      <div class="avatar">HK</div>
+      <div class="badges">
+        <span class="badge">✓ VERIFIED OVERSEAS DESK</span>
+        <span class="badge">RERA / FREEHOLD READY</span>
       </div>
-    </section>
-
-    <section class="panel">
-      <div class="panel-head">
-        <h2>Active Global Listings</h2>
-        <span id="currLabel">Showing prices in USD</span>
+      <div class="hero-title">
+        <h1>Horizon Estates Global</h1>
+        <p>Dubai Marina • West London • Palm Jumeirah • Overseas Desk</p>
       </div>
-      <div class="listings" id="listingsGrid"></div>
-    </section>
 
-    <section class="panel">
-      <div class="panel-head">
-        <h2>Buyer Payment Estimator</h2>
-        <span>Interactive Client Tool</span>
-      </div>
-      <div class="calc-grid">
-        <div>
-          <div class="slider-row">
-            <label for="priceSlider"><span>Property Value</span><strong id="calcPriceLabel">$1,250,000</strong></label>
-            <input id="priceSlider" type="range" min="250000" max="3000000" step="25000" value="1250000" oninput="updateCalc()" />
-          </div>
-          <div class="slider-row">
-            <label for="downSlider"><span>Down Payment</span><strong id="downLabel">25%</strong></label>
-            <input id="downSlider" type="range" min="10" max="60" step="5" value="25" oninput="updateCalc()" />
-          </div>
-          <div class="chips" id="tenureChips">
-            <button type="button" class="chip" data-yrs="5" onclick="setTenure(5)">5 Yrs</button>
-            <button type="button" class="chip active" data-yrs="10" onclick="setTenure(10)">10 Yrs</button>
-            <button type="button" class="chip" data-yrs="20" onclick="setTenure(20)">20 Yrs</button>
-            <button type="button" class="chip" data-yrs="25" onclick="setTenure(25)">25 Yrs</button>
-          </div>
-        </div>
-        <div class="est-card">
-          <small>ESTIMATED MONTHLY</small>
-          <strong id="monthlyOut">$9,890 / mo</strong>
-          <span id="finOut">Indicative 5.2% p.a. • Instant WhatsApp quote</span>
-          <div style="margin-top:12px;">
-            <button type="button" class="btn-wa" style="width:100%;" onclick="shareEstimate()">Send Quote on WhatsApp</button>
-          </div>
-        </div>
-      </div>
-    </section>
+      <div class="divider"></div>
 
-    <section class="panel">
-      <div class="panel-head">
-        <h2>2-Agent Quick-Switch Desk</h2>
-        <span>Direct Routing</span>
+      <div class="sec-head">
+        <span>ACTIVE SALES DESK</span>
+        <span class="sub">+92 313 2532407</span>
       </div>
       <div class="agents">
-        <div class="agent">
-          <div>
-            <strong>Sarah Jenkins</strong>
-            <span>Senior Overseas Advisor • London / EU</span>
-          </div>
-          <button type="button" class="btn-wa" onclick="inquiry('Direct Desk: Sarah Jenkins')">Chat</button>
+        <button type="button" class="agent-btn active" onclick="pickAgent(this, 'Sarah Jenkins (London / EU)')">
+          <strong>Sarah Jenkins</strong>
+          <span>Senior Advisor • UK/EU</span>
+        </button>
+        <button type="button" class="agent-btn" onclick="pickAgent(this, 'Tariq Al-Mansoor (Dubai / GCC)')">
+          <strong>Tariq Al-Mansoor</strong>
+          <span>Prime Desk • UAE/GCC</span>
+        </button>
+      </div>
+
+      <div class="cta-pair">
+        <button type="button" class="btn-wa" onclick="wa('Inquiry via Global Property Card')">WhatsApp</button>
+        <button type="button" class="btn-call" onclick="openModal('Direct Callback', 'Request an overseas advisor call on WhatsApp.')">Call Now</button>
+      </div>
+
+      <div class="util-row">
+        <button type="button" class="util-btn" onclick="copyUrl()">Copy Link</button>
+        <button type="button" class="util-btn" onclick="saveVcf()">Save vCard</button>
+        <button type="button" class="util-btn" onclick="openModal('Investor Brochure', 'Downloadable floorplans, yield sheet, and payment schedule ready for overseas buyers.')">Brochure</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="sec-head">
+        <span>FEATURED LISTINGS</span>
+        <span class="sub">Tap to calculate</span>
+      </div>
+      <div id="listingList"></div>
+
+      <div class="divider"></div>
+
+      <div class="sec-head">
+        <span>SMART PAYMENT ESTIMATOR</span>
+        <span class="sub" id="deskTag">Dubai / Global</span>
+      </div>
+      <div class="presets">
+        <button type="button" class="preset-btn" onclick="setPrice(500000, this)">$500k</button>
+        <button type="button" class="preset-btn" onclick="setPrice(950000, this)">$950k</button>
+        <button type="button" class="preset-btn active" onclick="setPrice(1250000, this)">$1.25M</button>
+        <button type="button" class="preset-btn" onclick="setPrice(2400000, this)">$2.4M</button>
+      </div>
+
+      <div class="slider-box">
+        <label for="pRange"><span>Property Price</span><strong id="pLabel">$1,250,000</strong></label>
+        <input id="pRange" type="range" min="250000" max="3500000" step="25000" value="1250000" oninput="recalc()" />
+      </div>
+      <div class="slider-box">
+        <label for="dRange"><span>Down Payment</span><strong id="dLabel">20%</strong></label>
+        <input id="dRange" type="range" min="10" max="60" step="5" value="20" oninput="recalc()" />
+      </div>
+
+      <div class="sec-head"><span>PLAN DURATION</span></div>
+      <div class="dur-row">
+        <button type="button" class="dur-btn" data-m="12" onclick="setMonths(12)">12 mo</button>
+        <button type="button" class="dur-btn" data-m="24" onclick="setMonths(24)">24 mo</button>
+        <button type="button" class="dur-btn active" data-m="36" onclick="setMonths(36)">36 mo</button>
+        <button type="button" class="dur-btn" data-m="48" onclick="setMonths(48)">48 mo</button>
+        <button type="button" class="dur-btn" data-m="60" onclick="setMonths(60)">60 mo</button>
+      </div>
+
+      <div class="est-banner">
+        <small>ESTIMATED MONTHLY PAYMENT</small>
+        <strong id="moOut">$27,778</strong>
+        <div class="bar-track"><div class="bar-fill" id="barFill"></div></div>
+        <div class="split-grid">
+          <div class="split-box"><span>• Down Payment</span><strong id="dpOut">$250,000</strong></div>
+          <div class="split-box"><span>• Balance</span><strong id="balOut">$1,000,000</strong></div>
         </div>
-        <div class="agent">
-          <div>
-            <strong>Tariq Al-Mansoor</strong>
-            <span>GCC &amp; Prime Assets • Dubai / Riyadh</span>
-          </div>
-          <button type="button" class="btn-wa" onclick="inquiry('Direct Desk: Tariq Al-Mansoor')">Chat</button>
+      </div>
+      <button type="button" class="btn-wa" style="width:100%;" onclick="sendCalcWa()">Book Private Viewing on WhatsApp</button>
+
+      <div class="divider"></div>
+
+      <div class="sec-head">
+        <span>OFFICE PIN &amp; BROCHURE</span>
+        <span class="sub">Marina / London</span>
+      </div>
+      <div class="pin-box">
+        <p>Marina Plaza Tower, Suite 1402 • Freehold &amp; escrow documentation available on request.</p>
+        <div class="pin-btns">
+          <button type="button" class="util-btn" onclick="openModal('Office Location', 'Marina Plaza Tower, Suite 1402 — Direct virtual &amp; in-person viewings.')">Open Maps</button>
+          <button type="button" class="util-btn" onclick="openModal('Preview Brochure', 'Investor deck with floorplans, ROI projections, and handover dates.')">Preview Brochure</button>
         </div>
       </div>
-    </section>
 
-    <section class="panel" id="plans">
-      <div class="panel-head">
-        <h2>Card Pricing (Starter vs. Pro Upgrade)</h2>
-        <span>One-Time Card Plans — Not Agency Retainers</span>
+      <div class="sec-head">
+        <span>REQUEST INSTANT CALLBACK</span>
+        <span class="sub">WhatsApp Desk</span>
       </div>
-      <div class="pricing-grid">
-        <article class="plan">
-          <div>
-            <h3>Starter Card</h3>
-            <div class="price">$35 <span style="font-size:13px;color:var(--muted);font-weight:600;">one-time</span></div>
-            <ul>
-              <li>Hosted global property card link</li>
-              <li>Active listings + USD/AED/GBP switcher</li>
-              <li>Interactive payment estimator</li>
-              <li>1-tap vCard &amp; share link</li>
-              <li>1 round of edits</li>
-            </ul>
-          </div>
-          <button type="button" class="btn-outline" style="width:100%;" onclick="inquiry('Order: International Starter Card ($35)')">Get Starter — $35</button>
-        </article>
+      <div class="field"><input id="cbName" type="text" placeholder="Your Full Name" /></div>
+      <div class="field"><input id="cbPhone" type="text" placeholder="Phone / WhatsApp (e.g. +971-50-xxxxxxx)" /></div>
+      <button type="button" class="btn-call" style="width:100%;" onclick="sendCallback()">Send Callback Request on WhatsApp</button>
 
-        <article class="plan pro">
-          <div>
-            <h3>Pro Card Upgrade</h3>
-            <div class="price">$79 <span style="font-size:13px;color:var(--muted);font-weight:600;">one-time upgrade</span></div>
-            <ul>
-              <li>Everything in Starter Card</li>
-              <li>2-agent quick-switch WhatsApp desk</li>
-              <li>Brochure &amp; floorplan preview modal</li>
-              <li>Map &amp; timezone viewing trigger</li>
-              <li>2 rounds of edits + polish</li>
-            </ul>
-          </div>
-          <button type="button" class="btn-wa" style="width:100%;" onclick="inquiry('Order: International Pro Card Upgrade ($79)')">Upgrade to Pro — $79</button>
-        </article>
-      </div>
+      <div class="footer-txt">Powered by <strong>HK Media</strong> • Global Digital Property Cards</div>
     </section>
-
-    <footer class="footer-note">
-      <div><strong>HK Media</strong> • International Digital Property Card</div>
-      <div>Optional custom domain binding &amp; extra listings billed separately.</div>
-    </footer>
   </main>
 
-  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
-    <div class="modal" onclick="event.stopPropagation()">
-      <h3 id="modalTitle">Brochure &amp; Floorplan</h3>
-      <p id="modalBody">High-resolution PDF deck, floorplan breakdown, and direct buyer sharing ready for overseas investors.</p>
-      <div style="display:flex;gap:10px;justify-content:flex-end;">
-        <button type="button" class="btn-outline" onclick="hideModal()">Close</button>
-        <button type="button" class="btn-wa" onclick="inquiry(document.getElementById('modalTitle').textContent)">Request Full Deck</button>
+  <div class="modal-bg" id="modalBg" onclick="if(event.target.id==='modalBg')closeModal()">
+    <div class="modal-card">
+      <h3 id="mTitle">Details</h3>
+      <p id="mBody"></p>
+      <div style="display:flex;gap:8px;justify-content:flex-end;">
+        <button type="button" class="util-btn" onclick="closeModal()">Close</button>
+        <button type="button" class="btn-wa" onclick="wa(document.getElementById('mTitle').textContent)">WhatsApp</button>
       </div>
     </div>
   </div>
-
   <div class="toast" id="toast">Copied</div>
 
   <script>
+    const CARD_TIER_REF = "$37";
     const WA_PHONE = "923132532407";
     const RATES = {
-      USD: { sym: "$", rate: 1, label: "USD" },
-      AED: { sym: "AED ", rate: 3.6725, label: "AED" },
-      GBP: { sym: "£", rate: 0.79, label: "GBP" }
+      USD: { sym: "$", rate: 1 },
+      AED: { sym: "AED ", rate: 3.6725 },
+      GBP: { sym: "£", rate: 0.79 }
     };
-    const PROPERTIES = [
-      { tag: "PRIME PENTHOUSE", title: "Marina Sky Penthouse", loc: "Dubai Marina, UAE", usd: 1250000, specs: "4 Bed • 4,850 sq.ft • Sea View" },
-      { tag: "TOWNHOUSE", title: "Kensington Garden Residence", loc: "West London, UK", usd: 1850000, specs: "5 Bed • 3,900 sq.ft • Private Patio" },
-      { tag: "WATERFRONT VILLA", title: "Palm Crest Villa", loc: "Palm Jumeirah, UAE", usd: 2400000, specs: "6 Bed • 7,200 sq.ft • Private Berth" }
+    const LISTINGS = [
+      { title: "3-Bed Sea-Facing Apartment", meta: "2,400 Sq Ft • Freehold / Easy Plan", area: "Dubai Marina", usd: 1250000 },
+      { title: "250 Sq Yds Residential Plot", meta: "Prime Precinct • Handover Ready", area: "Palm Desk", usd: 950000 },
+      { title: "Commercial Corner Suite", meta: "Main Boulevard • High Rental Yield", area: "West London", usd: 1850000 }
     ];
+    let curr = "USD", months = 36, agent = "Sarah Jenkins (London / EU)";
 
-    let currentCurr = "USD";
-    let tenureYears = 10;
-
-    function fmtMoney(usdAmount) {
-      const { sym, rate } = RATES[currentCurr];
-      const val = Math.round(usdAmount * rate);
-      return sym + val.toLocaleString("en-US");
+    function fmt(usd) {
+      return RATES[curr].sym + Math.round(usd * RATES[curr].rate).toLocaleString("en-US");
     }
-
-    function renderListings() {
-      const grid = document.getElementById("listingsGrid");
-      grid.innerHTML = PROPERTIES.map(p => `
-        <article class="listing">
-          <div>
-            <div class="tag">${p.tag}</div>
-            <h3>${p.title}</h3>
-            <div class="loc">${p.loc}</div>
-            <div class="amt">${fmtMoney(p.usd)}</div>
-            <div class="specs">${p.specs}</div>
-          </div>
-          <button type="button" class="btn-outline" style="width:100%;" onclick="inquiry('Listing Inquiry: ${p.title} (${fmtMoney(p.usd)})')">Inquire on WhatsApp</button>
-        </article>
-      `).join("");
-
-      document.getElementById("heroPrice").textContent = fmtMoney(PROPERTIES[0].usd);
-      document.getElementById("currLabel").textContent = `Showing prices in ${RATES[currentCurr].label}`;
-      updateCalc();
-    }
-
-    function setCurrency(code) {
-      currentCurr = code;
-      document.querySelectorAll(".curr-btn").forEach(b => b.classList.toggle("active", b.dataset.curr === code));
+    function setCurr(c) {
+      curr = c;
+      document.querySelectorAll(".curr-switch button").forEach(b => b.classList.toggle("active", b.dataset.c === c));
       renderListings();
+      recalc();
     }
-
-    function setTenure(yrs) {
-      tenureYears = yrs;
-      document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", Number(c.dataset.yrs) === yrs));
-      updateCalc();
+    function pickAgent(el, name) {
+      agent = name;
+      document.querySelectorAll(".agent-btn").forEach(b => b.classList.remove("active"));
+      el.classList.add("active");
     }
-
-    function updateCalc() {
-      const priceUsd = Number(document.getElementById("priceSlider").value);
-      const downPct = Number(document.getElementById("downSlider").value);
-      document.getElementById("calcPriceLabel").textContent = fmtMoney(priceUsd);
-      document.getElementById("downLabel").textContent = `${downPct}%`;
-
-      const principal = priceUsd * (1 - downPct / 100);
-      const r = 0.052 / 12;
-      const n = tenureYears * 12;
-      const monthlyUsd = (principal * r) / (1 - Math.pow(1 + r, -n));
-      document.getElementById("monthlyOut").textContent = `${fmtMoney(monthlyUsd)} / mo`;
-      document.getElementById("finOut").textContent = `Indicative 5.2% p.a. • ${tenureYears} yrs`;
+    function renderListings() {
+      document.getElementById("listingList").innerHTML = LISTINGS.map(l => `
+        <div class="listing" onclick="setPrice(${l.usd})">
+          <div>
+            <h3>${l.title}</h3>
+            <p>${l.meta}</p>
+            <strong>${fmt(l.usd)}</strong>
+          </div>
+          <div class="listing-right">
+            <span class="area-tag">${l.area}</span>
+            <span class="calc-link">Calculate →</span>
+          </div>
+        </div>
+      `).join("");
     }
-
-    function inquiry(topic) {
-      const msg = `Hello HK Media Global Desk — ${topic} (${currentCurr}).`;
-      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    function setPrice(usd, el) {
+      const r = document.getElementById("pRange");
+      r.value = Math.min(Math.max(usd, Number(r.min)), Number(r.max));
+      if (el) {
+        document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+        el.classList.add("active");
+      }
+      recalc();
     }
-
-    function shareEstimate() {
-      const monthly = document.getElementById("monthlyOut").textContent;
-      const val = document.getElementById("calcPriceLabel").textContent;
-      inquiry(`Payment Estimate: ${val} -> ${monthly} (${tenureYears} yrs)`);
+    function setMonths(m) {
+      months = m;
+      document.querySelectorAll(".dur-btn").forEach(b => b.classList.toggle("active", Number(b.dataset.m) === m));
+      recalc();
     }
-
-    function copyShareLink() {
-      navigator.clipboard?.writeText(window.location.href).catch(() => {});
-      showToast("Link copied");
+    function recalc() {
+      const p = Number(document.getElementById("pRange").value);
+      const d = Number(document.getElementById("dRange").value);
+      document.getElementById("pLabel").textContent = fmt(p);
+      document.getElementById("dLabel").textContent = d + "%";
+      const dp = p * (d / 100);
+      const bal = p - dp;
+      const mo = bal / months;
+      document.getElementById("dpOut").textContent = fmt(dp);
+      document.getElementById("balOut").textContent = fmt(bal);
+      document.getElementById("moOut").textContent = fmt(mo);
+      document.getElementById("barFill").style.width = Math.min(100, Math.max(12, d)) + "%";
     }
-
-    function downloadVCard() {
-      const vcf = [
-        "BEGIN:VCARD",
-        "VERSION:3.0",
-        "FN:HK Media Global Desk",
-        "ORG:HK Media",
-        "TEL;TYPE=CELL:+923132532407",
-        "END:VCARD"
-      ].join("\n");
-      const blob = new Blob([vcf], { type: "text/vcard" });
-      const url = URL.createObjectURL(blob);
+    function wa(text) {
+      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text + " | " + agent + " | " + curr)}`, "_blank", "noopener");
+    }
+    function sendCalcWa() {
+      wa(`Viewing Request: ${document.getElementById("pLabel").textContent}, ${months} mo (${document.getElementById("moOut").textContent}/mo)`);
+    }
+    function sendCallback() {
+      const n = document.getElementById("cbName").value.trim() || "Overseas Buyer";
+      const ph = document.getElementById("cbPhone").value.trim() || "Not provided";
+      wa(`Callback Request — Name: ${n}, Phone: ${ph}`);
+    }
+    function copyUrl() {
+      navigator.clipboard?.writeText(location.href).catch(() => {});
+      toast("Link copied");
+    }
+    function saveVcf() {
+      const vcf = "BEGIN:VCARD\nVERSION:3.0\nFN:Horizon Estates Global\nTEL;TYPE=CELL:+923132532407\nEND:VCARD";
       const a = document.createElement("a");
-      a.href = url;
-      a.download = "HK-Media-Global.vcf";
+      a.href = URL.createObjectURL(new Blob([vcf], { type: "text/vcard" }));
+      a.download = "HK-Global-Card.vcf";
       a.click();
-      URL.revokeObjectURL(url);
-      showToast("vCard downloaded");
+      toast("vCard saved");
     }
-
-    function openBrochure() {
-      document.getElementById("modalTitle").textContent = "Brochure & Floorplan Preview";
-      document.getElementById("modalBody").textContent = "Marina Sky Penthouse — 4 Beds, panoramic terrace, payment plan schedule, and shareable investor deck.";
-      document.getElementById("modalBackdrop").classList.add("open");
+    function openModal(t, b) {
+      document.getElementById("mTitle").textContent = t;
+      document.getElementById("mBody").textContent = b;
+      document.getElementById("modalBg").classList.add("open");
     }
-
-    function openMap() {
-      document.getElementById("modalTitle").textContent = "Location & Timezone Desk";
-      document.getElementById("modalBody").textContent = "Dubai Marina (GST UTC+4) • London (GMT/BST) • Direct private viewings scheduled on WhatsApp.";
-      document.getElementById("modalBackdrop").classList.add("open");
+    function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
+    function toast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 1600);
     }
-
-    function hideModal() { document.getElementById("modalBackdrop").classList.remove("open"); }
-    function closeModal(e) { if (e.target.id === "modalBackdrop") hideModal(); }
-
-    function showToast(text) {
-      const t = document.getElementById("toast");
-      t.textContent = text;
-      t.classList.add("show");
-      setTimeout(() => t.classList.remove("show"), 1800);
-    }
-
     renderListings();
+    recalc();
   </script>
 </body>
-</html></pre>
-        </body>
-    </html>
+</html>
