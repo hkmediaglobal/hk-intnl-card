@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#140B0E" />
-  <title>HK Media — Global Digital Property Card</title>
+  <title>Global Digital Property Card</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -55,7 +55,7 @@
       width: 66px; height: 66px; margin: 0 auto 12px; border-radius: 999px;
       border: 1.5px solid var(--gold); background: rgba(90,11,28,0.45); color: var(--gold-soft);
       display: grid; place-items: center; font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 22px; font-weight: 800;
+      font-size: 22px; font-weight: 800; letter-spacing: 0.5px;
     }
     .badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
     .badge {
@@ -162,26 +162,19 @@
     </div>
 
     <section class="card">
-      <div class="avatar">HK</div>
+      <div class="avatar" id="brandLogo">GC</div>
       <div class="badges">
         <span class="badge">✓ VERIFIED OVERSEAS DESK</span>
         <span class="badge" id="marketBadge">US MORTGAGE / ESCROW</span>
       </div>
       <div class="hero-title">
-        <h1>Horizon Estates Global</h1>
-        <p>USA (Sq Ft &amp; Acres) • UK (Freehold) • Dubai (RERA)</p>
+        <h1 id="brandName">Cardone Estates Global</h1>
+        <p id="brandSub">USA Estate Broker • Sq Ft &amp; Acres • Escrow Ready</p>
       </div>
 
       <div class="divider"></div>
-      <div class="sec-head"><span>ACTIVE SALES DESK</span><span class="sub">+92 313 2532407</span></div>
-      <div class="agents">
-        <button type="button" class="agent-btn active" onclick="pickAgent(this, 'Sarah Jenkins (US / UK)')">
-          <strong>Sarah Jenkins</strong><span>US &amp; UK Desk</span>
-        </button>
-        <button type="button" class="agent-btn" onclick="pickAgent(this, 'Tariq Al-Mansoor (Dubai)')">
-          <strong>Tariq Al-Mansoor</strong><span>GCC &amp; Dubai Desk</span>
-        </button>
-      </div>
+      <div class="sec-head"><span>ACTIVE SALES DESK</span><span class="sub" id="deskPhone">+1 (305) 555-0194</span></div>
+      <div class="agents" id="agentsGrid"></div>
 
       <div class="cta-pair">
         <button type="button" class="btn-wa" onclick="wa('Inquiry via Global Card')">WhatsApp</button>
@@ -268,46 +261,84 @@
     const SQFT_PER_ACRE = 43560;
     const MARKETS = {
       USD: {
+        logo: "GC",
+        name: "Cardone Estates Global",
+        sub: "USA Estate Broker • Sq Ft & Acres • Escrow Ready",
+        phone: "+1 (305) 555-0194",
+        agents: [
+          { name: "Brandon Miller", role: "Senior Broker • US Desk" },
+          { name: "Hannah Brooks", role: "Land & Mortgage • US Desk" }
+        ],
         sym: "$", rate: 1, badge: "US MORTGAGE / ESCROW", mode: "Mortgage Term",
         moTitle: "ESTIMATED MONTHLY MORTGAGE",
         note: "Indicative 6.2% APR • Excludes property tax, HOA & closing",
         docTag: "Title / Escrow",
         docCopy: "US: Sq Ft & acres used (1 acre = 43,560 sq.ft). Mortgage, HOA dues, closing costs & property tax apply.",
-        terms: [15, 20, 25, 30], defaultTerm: 30, rateAnnual: 0.062, isPlan: false, showAcres: true
+        terms: [15, 20, 25, 30], defaultTerm: 30, rateAnnual: 0.062, isPlan: false, showAcres: true,
+        listings: [
+          { title: "Austin Hills Ranch", meta: "2.5 acres (108,900 sq.ft) • 30-Yr Mortgage", area: "USA • Acres", price: 850000 },
+          { title: "Brickell Sky Residence", meta: "2,150 sq.ft • HOA $540/mo • Escrow Ready", area: "Miami • USD", price: 1250000 }
+        ]
       },
       GBP: {
-        sym: "£", rate: 0.79, badge: "UK FREEHOLD / MORTGAGE", mode: "Mortgage Term",
+        logo: "TW",
+        name: "Thames & Wren Realty",
+        sub: "UK Estate Broker • Freehold / Leasehold • SDLT Ready",
+        phone: "+44 20 7946 0821",
+        agents: [
+          { name: "Oliver Bennett", role: "Prime Director • London Desk" },
+          { name: "Charlotte Davies", role: "Conveyancing • UK Desk" }
+        ],
+        sym: "£", rate: 1, badge: "UK FREEHOLD / MORTGAGE", mode: "Mortgage Term",
         moTitle: "ESTIMATED MONTHLY MORTGAGE",
         note: "Indicative 4.8% rate • SDLT & solicitor fees separate",
         docTag: "Freehold / Lease",
         docCopy: "UK: Sq Ft used. Check Freehold vs Leasehold, service charge, ground rent & SDLT.",
-        terms: [15, 20, 25, 30], defaultTerm: 25, rateAnnual: 0.048, isPlan: false, showAcres: false
+        terms: [15, 20, 25, 30], defaultTerm: 25, rateAnnual: 0.048, isPlan: false, showAcres: false,
+        listings: [
+          { title: "Kensington Garden Flat", meta: "1,480 sq.ft • Freehold • SDLT & Conveyancing", area: "London • GBP", price: 980000 },
+          { title: "Mayfair Townhouse", meta: "2,900 sq.ft • Private Patio • Mortgage Ready", area: "UK • GBP", price: 1650000 }
+        ]
       },
       AED: {
-        sym: "AED ", rate: 3.6725, badge: "DUBAI RERA / PAYMENT PLAN", mode: "Installments",
+        logo: "AM",
+        name: "Al Manara Properties",
+        sub: "Dubai Estate Broker • RERA / Escrow • Payment Plans",
+        phone: "+971 4 555 0148",
+        agents: [
+          { name: "Tariq Al-Mansoor", role: "Partner Desk • Dubai Marina" },
+          { name: "Noora Al-Hashimi", role: "Off-Plan & RERA • UAE Desk" }
+        ],
+        sym: "AED ", rate: 1, badge: "DUBAI RERA / PAYMENT PLAN", mode: "Installments",
         moTitle: "ESTIMATED MONTHLY PLAN",
         note: "0% dev-plan indicative • 4% DLD & trustee fees separate",
         docTag: "RERA / Escrow",
         docCopy: "Dubai: Sq Ft used. Off-plan payment plans (60/40, post-handover) or UAE mortgage; DLD applies.",
-        terms: [24, 36, 48, 60], defaultTerm: 36, rateAnnual: 0, isPlan: true, showAcres: false
+        terms: [24, 36, 48, 60], defaultTerm: 36, rateAnnual: 0, isPlan: true, showAcres: false,
+        listings: [
+          { title: "Marina Sky Penthouse", meta: "2,400 sq.ft • 60/40 Plan • RERA Escrow", area: "Dubai • AED", price: 4200000 },
+          { title: "Palm Crest Villa", meta: "6,800 sq.ft • Handover Ready • DLD Registered", area: "Palm • AED", price: 8900000 }
+        ]
       }
     };
-    const LISTINGS = [
-      { market: "USD", title: "Texas Ranch & Residence", meta: "2.5 acres (108,900 sq.ft) • 30-Yr Mortgage", area: "USA • Acres", usd: 850000 },
-      { market: "GBP", title: "Kensington Garden Flat", meta: "1,480 sq.ft • Freehold • SDLT & Conveyancing", area: "UK • GBP", usd: 1150000 },
-      { market: "AED", title: "Marina Sky Penthouse", meta: "2,400 sq.ft • 60/40 Plan • RERA Escrow", area: "Dubai • AED", usd: 1250000 }
-    ];
-    let mkt = "USD", term = 30, agent = "Sarah Jenkins (US / UK)";
 
-    function fmt(usd) {
+    let mkt = "USD", term = 30, agent = "Brandon Miller (US Desk)";
+
+    function fmt(amount) {
       const m = MARKETS[mkt];
-      return m.sym + Math.round(usd * m.rate).toLocaleString("en-US");
+      return m.sym + Math.round(amount * m.rate).toLocaleString("en-US");
     }
     function setMarket(code) {
       mkt = code;
       const m = MARKETS[code];
       term = m.defaultTerm;
+      agent = `${m.agents[0].name} (${code})`;
+
       document.querySelectorAll(".curr-switch button").forEach(b => b.classList.toggle("active", b.dataset.c === code));
+      document.getElementById("brandLogo").textContent = m.logo;
+      document.getElementById("brandName").textContent = m.name;
+      document.getElementById("brandSub").textContent = m.sub;
+      document.getElementById("deskPhone").textContent = m.phone;
       document.getElementById("marketBadge").textContent = m.badge;
       document.getElementById("modeTag").textContent = m.mode;
       document.getElementById("moTitle").textContent = m.moTitle;
@@ -316,9 +347,31 @@
       document.getElementById("docCopy").textContent = m.docCopy;
       document.getElementById("acreBox").style.display = m.showAcres ? "block" : "none";
       document.getElementById("landInfo").style.display = m.showAcres ? "flex" : "none";
+
+      const pRange = document.getElementById("pRange");
+      if (code === "AED") {
+        pRange.min = 1000000; pRange.max = 15000000; pRange.step = 250000; pRange.value = 4200000;
+      } else {
+        pRange.min = 250000; pRange.max = 3500000; pRange.step = 25000; pRange.value = 850000;
+      }
+
+      renderAgents();
       renderTerms();
       renderListings();
       recalc();
+    }
+    function renderAgents() {
+      const m = MARKETS[mkt];
+      document.getElementById("agentsGrid").innerHTML = m.agents.map((a, idx) => `
+        <button type="button" class="agent-btn ${idx === 0 ? "active" : ""}" onclick="pickAgent(this, '${a.name} (${mkt})')">
+          <strong>${a.name}</strong><span>${a.role}</span>
+        </button>
+      `).join("");
+    }
+    function pickAgent(el, name) {
+      agent = name;
+      document.querySelectorAll(".agent-btn").forEach(b => b.classList.remove("active"));
+      el.classList.add("active");
     }
     function renderTerms() {
       const m = MARKETS[mkt];
@@ -327,18 +380,14 @@
       `).join("");
     }
     function setTerm(t) { term = t; renderTerms(); recalc(); }
-    function pickAgent(el, name) {
-      agent = name;
-      document.querySelectorAll(".agent-btn").forEach(b => b.classList.remove("active"));
-      el.classList.add("active");
-    }
     function renderListings() {
-      document.getElementById("listingList").innerHTML = LISTINGS.map(l => `
-        <div class="listing" onclick="setMarket('${l.market}'); setPrice(${l.usd});">
+      const m = MARKETS[mkt];
+      document.getElementById("listingList").innerHTML = m.listings.map(l => `
+        <div class="listing" onclick="setPrice(${l.price})">
           <div>
             <h3>${l.title}</h3>
             <p>${l.meta}</p>
-            <strong>${fmt(l.usd)}</strong>
+            <strong>${fmt(l.price)}</strong>
           </div>
           <div class="listing-right">
             <span class="area-tag">${l.area}</span>
@@ -347,9 +396,9 @@
         </div>
       `).join("");
     }
-    function setPrice(usd) {
+    function setPrice(val) {
       const r = document.getElementById("pRange");
-      r.value = Math.min(Math.max(usd, Number(r.min)), Number(r.max));
+      r.value = Math.min(Math.max(val, Number(r.min)), Number(r.max));
       recalc();
     }
     function recalc() {
@@ -376,7 +425,7 @@
       document.getElementById("moOut").textContent = fmt(mo);
     }
     function wa(text) {
-      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text + " | " + agent + " | " + mkt)}`, "_blank", "noopener");
+      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text + " | " + agent + " | " + MARKETS[mkt].name)}`, "_blank", "noopener");
     }
     function sendCalcWa() {
       const extra = mkt === "USD" ? `, ${document.getElementById("aRange").value} acres` : "";
@@ -389,10 +438,11 @@
     }
     function copyUrl() { navigator.clipboard?.writeText(location.href).catch(() => {}); toast("Link copied"); }
     function saveVcf() {
-      const vcf = "BEGIN:VCARD\nVERSION:3.0\nFN:Horizon Estates Global\nTEL;TYPE=CELL:+923132532407\nEND:VCARD";
+      const m = MARKETS[mkt];
+      const vcf = `BEGIN:VCARD\nVERSION:3.0\nFN:${m.name}\nTEL;TYPE=CELL:+923132532407\nEND:VCARD`;
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([vcf], { type: "text/vcard" }));
-      a.download = "HK-Global-Card.vcf";
+      a.download = `${m.logo}-Global-Card.vcf`;
       a.click();
       toast("vCard saved");
     }
@@ -407,7 +457,7 @@
       el.textContent = msg; el.classList.add("show");
       setTimeout(() => el.classList.remove("show"), 1600);
     }
-    renderTerms(); renderListings(); recalc();
+    setMarket("USD");
   </script>
 </body>
 </html>
